@@ -1,0 +1,107 @@
+{
+    "event":  "level",
+    "phrases":  [
+                    {
+                        "weight":  2,
+                        "tags":  {
+                                     "active":  2
+                                 },
+                        "minLevel":  1,
+                        "text":  "叮！等级提升！我是不是又变强啦？"
+                    },
+                    {
+                        "weight":  2,
+                        "tags":  {
+                                     "proud":  2,
+                                     "active":  2
+                                 },
+                        "minLevel":  1,
+                        "text":  "嘿嘿，这就是成长的感觉！"
+                    },
+                    {
+                        "weight":  2,
+                        "tags":  {
+                                     "gentle":  3
+                                 },
+                        "minLevel":  1,
+                        "text":  "谢谢你一直陪着我……"
+                    },
+                    {
+                        "weight":  2,
+                        "tags":  {
+                                     "gentle":  2,
+                                     "active":  1
+                                 },
+                        "minLevel":  1,
+                        "text":  "升级了，主人要摸摸我奖励一下！"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "proud":  3
+                                 },
+                        "minLevel":  1,
+                        "text":  "哼，区区等级而已……才没有很开心。"
+                    },
+                    {
+                        "weight":  2,
+                        "tags":  {
+                                     "cool":  2
+                                 },
+                        "minLevel":  1,
+                        "text":  "……嗯，离星光又近了一步。"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "active":  3
+                                 },
+                        "minLevel":  20,
+                        "text":  "新的力量涌上来啦！"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "gentle":  3
+                                 },
+                        "minLevel":  50,
+                        "text":  "满级之前，我都会一直陪着你的。"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "active":  2,
+                                     "cool":  1
+                                 },
+                        "minLevel":  1,
+                        "text":  "升级成功！下一颗星星正在赶来的路上！"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "gentle":  2,
+                                     "proud":  1
+                                 },
+                        "minLevel":  5,
+                        "text":  "因为有你在，我才会变得这么厉害呀。"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "cool":  2,
+                                     "gentle":  1
+                                 },
+                        "minLevel":  10,
+                        "text":  "等级 +1，星光 +1，对你的喜欢 +100。"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "active":  3,
+                                     "proud":  1
+                                 },
+                        "minLevel":  25,
+                        "text":  "噢啦噢啦！这就是星之力的感觉吗！"
+                    }
+                ]
+}

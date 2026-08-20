@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 离线插件 marker：com.android.library（实现由 com.android.tools.build:gradle 提供，命中本地缓存） -->
+<project>
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.android.library</groupId>
+  <artifactId>com.android.library.gradle.plugin</artifactId>
+  <version>8.5.2</version>
+  <packaging>pom</packaging>
+  <dependencies>
+    <dependency>
+      <groupId>com.android.tools.build</groupId>
+      <artifactId>gradle</artifactId>
+      <version>8.5.2</version>
+    </dependency>
+  </dependencies>
+</project>

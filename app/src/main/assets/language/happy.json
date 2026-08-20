@@ -1,0 +1,115 @@
+{
+    "event":  "happy",
+    "phrases":  [
+                    {
+                        "weight":  2,
+                        "tags":  {
+                                     "gentle":  2
+                                 },
+                        "minLevel":  1,
+                        "text":  "今天也要一起加油哦！"
+                    },
+                    {
+                        "weight":  2,
+                        "tags":  {
+                                     "active":  3
+                                 },
+                        "minLevel":  1,
+                        "text":  "耶！最喜欢主人啦！"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "proud":  2,
+                                     "active":  2
+                                 },
+                        "minLevel":  1,
+                        "text":  "嘿嘿，我超厉害的！"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "active":  2
+                                 },
+                        "minLevel":  1,
+                        "text":  "心情好到要飘起来啦～"
+                    },
+                    {
+                        "weight":  2,
+                        "tags":  {
+                                     "gentle":  3
+                                 },
+                        "minLevel":  1,
+                        "text":  "和你在一起，星星都更亮了呢。"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "proud":  3
+                                 },
+                        "minLevel":  1,
+                        "text":  "哼，也就一般般开心啦。"
+                    },
+                    {
+                        "weight":  2,
+                        "tags":  {
+                                     "cool":  2
+                                 },
+                        "minLevel":  1,
+                        "text":  "……嗯，还不错。"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "gentle":  2,
+                                     "cool":  1
+                                 },
+                        "minLevel":  10,
+                        "text":  "一起去看星星吗？"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "gentle":  3
+                                 },
+                        "minLevel":  20,
+                        "text":  "有你在，哪里都是银河。"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "active":  3,
+                                     "gentle":  1
+                                 },
+                        "minLevel":  1,
+                        "text":  "开心到原地转圈圈！转圈圈！"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "cool":  2,
+                                     "active":  1
+                                 },
+                        "minLevel":  4,
+                        "text":  "心情指数：★★★★★，鉴定完毕。"
+                    },
+                    {
+                        "weight":  2,
+                        "tags":  {
+                                     "gentle":  2,
+                                     "active":  1
+                                 },
+                        "minLevel":  1,
+                        "text":  "能遇到主人，是我最幸运的事啦～"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "proud":  2,
+                                     "cool":  1
+                                 },
+                        "minLevel":  15,
+                        "text":  "今天的我也完美得闪闪发光呢。"
+                    }
+                ]
+}

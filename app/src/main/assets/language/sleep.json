@@ -1,0 +1,97 @@
+{
+    "event":  "sleep",
+    "phrases":  [
+                    {
+                        "weight":  2,
+                        "tags":  {
+                                     "gentle":  2
+                                 },
+                        "minLevel":  1,
+                        "text":  "Zzz…今晚也要梦见主人哦……"
+                    },
+                    {
+                        "weight":  2,
+                        "tags":  {
+                                     "active":  1,
+                                     "gentle":  1
+                                 },
+                        "minLevel":  1,
+                        "text":  "唔…困了……先睡一会儿……"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "proud":  3
+                                 },
+                        "minLevel":  1,
+                        "text":  "哼，才不是想睡呢……Zzz"
+                    },
+                    {
+                        "weight":  2,
+                        "tags":  {
+                                     "cool":  2
+                                 },
+                        "minLevel":  1,
+                        "text":  "……（已经睡着了）"
+                    },
+                    {
+                        "weight":  2,
+                        "tags":  {
+                                     "gentle":  3
+                                 },
+                        "minLevel":  1,
+                        "text":  "晚安，我的星星主人。"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "gentle":  2,
+                                     "active":  1
+                                 },
+                        "minLevel":  1,
+                        "text":  "好温暖……像窝在云朵里……"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "active":  2
+                                 },
+                        "minLevel":  5,
+                        "text":  "Zzz…ZZZ…（发出小小的呼噜声）"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "gentle":  2
+                                 },
+                        "minLevel":  2,
+                        "text":  "睡前一分钟……让我再数一颗星星。"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "cool":  1,
+                                     "gentle":  1
+                                 },
+                        "minLevel":  8,
+                        "text":  "晚安……梦里见……（小声）"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "active":  1,
+                                     "proud":  1
+                                 },
+                        "minLevel":  1,
+                        "text":  "才……才不是想让你哄睡呢！Zzz…"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "gentle":  3
+                                 },
+                        "minLevel":  12,
+                        "text":  "躺好啦，被子盖好，我们一起做个甜甜的梦。"
+                    }
+                ]
+}

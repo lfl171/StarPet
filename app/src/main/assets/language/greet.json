@@ -1,0 +1,98 @@
+{
+    "event":  "greet",
+    "phrases":  [
+                    {
+                        "weight":  2,
+                        "tags":  {
+                                     "active":  2,
+                                     "gentle":  1
+                                 },
+                        "minLevel":  1,
+                        "text":  "主人回来啦！想我了吗？"
+                    },
+                    {
+                        "weight":  2,
+                        "tags":  {
+                                     "gentle":  2
+                                 },
+                        "minLevel":  1,
+                        "text":  "欢迎回来～今天也要元气满满哦！"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "proud":  3
+                                 },
+                        "minLevel":  1,
+                        "text":  "哼，这么久才来……"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "cool":  3
+                                 },
+                        "minLevel":  1,
+                        "text":  "……你来了。"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "gentle":  2
+                                 },
+                        "minLevel":  3,
+                        "text":  "早上好！今天的星星也在为你闪亮。"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "active":  3
+                                 },
+                        "minLevel":  5,
+                        "text":  "主人主人！快看我新学的动作！"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "cool":  2,
+                                     "gentle":  1
+                                 },
+                        "minLevel":  10,
+                        "text":  "回来啦。数据都帮你整理好了哦。"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "active":  2,
+                                     "gentle":  1
+                                 },
+                        "minLevel":  1,
+                        "text":  "欢迎回来！今天准备怎么安排我呀？"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "gentle":  2
+                                 },
+                        "minLevel":  2,
+                        "text":  "你回来啦，我给你留了一颗最亮的星星。"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "proud":  2,
+                                     "cool":  1
+                                 },
+                        "minLevel":  8,
+                        "text":  "哼，终于肯回来见我了？……开玩笑的啦。"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "active":  1,
+                                     "gentle":  2
+                                 },
+                        "minLevel":  15,
+                        "text":  "好久不见，我还以为你把我忘在星星上啦。"
+                    }
+                ]
+}

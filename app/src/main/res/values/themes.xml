@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 深空星海主题（暗黑科技 + 二次元治愈） -->
+    <style name="Theme.StarPet" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#101522</item>
+        <item name="android:statusBarColor">#101522</item>
+        <item name="android:navigationBarColor">#101522</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

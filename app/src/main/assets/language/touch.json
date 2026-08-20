@@ -1,0 +1,117 @@
+{
+    "event":  "touch",
+    "phrases":  [
+                    {
+                        "weight":  2,
+                        "tags":  {
+                                     "proud":  2,
+                                     "cool":  1
+                                 },
+                        "minLevel":  1,
+                        "text":  "……不要突然摸我啦！"
+                    },
+                    {
+                        "weight":  2,
+                        "tags":  {
+                                     "proud":  2
+                                 },
+                        "minLevel":  1,
+                        "text":  "诶诶？！你、你干嘛……"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "gentle":  2,
+                                     "active":  1
+                                 },
+                        "minLevel":  1,
+                        "text":  "唔…摸这里会痒痒的啦。"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "proud":  3
+                                 },
+                        "minLevel":  1,
+                        "text":  "哼，才没有很高兴呢。"
+                    },
+                    {
+                        "weight":  2,
+                        "tags":  {
+                                     "gentle":  2
+                                 },
+                        "minLevel":  1,
+                        "text":  "被摸头的感觉……还不错。"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "active":  2,
+                                     "gentle":  1
+                                 },
+                        "minLevel":  1,
+                        "text":  "别闹啦，再摸要晕过去了～"
+                    },
+                    {
+                        "weight":  2,
+                        "tags":  {
+                                     "cool":  3
+                                 },
+                        "minLevel":  1,
+                        "text":  "……（脸红了，说不出话）"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "gentle":  3
+                                 },
+                        "minLevel":  5,
+                        "text":  "主人的手好温暖呢。"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "active":  2,
+                                     "proud":  1
+                                 },
+                        "minLevel":  8,
+                        "text":  "再摸的话，我可是会害羞的哦？"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "gentle":  1,
+                                     "active":  1
+                                 },
+                        "minLevel":  1,
+                        "text":  "嘿嘿，被你发现我在偷懒啦？"
+                    },
+                    {
+                        "weight":  2,
+                        "tags":  {
+                                     "cool":  2,
+                                     "gentle":  1
+                                 },
+                        "minLevel":  12,
+                        "text":  "摸够了没？……嗯，再摸一下也可以。"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "proud":  1,
+                                     "cool":  1
+                                 },
+                        "minLevel":  3,
+                        "text":  "手感怎么样？我可是精心保养过的。"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "gentle":  2,
+                                     "cool":  1
+                                 },
+                        "minLevel":  6,
+                        "text":  "呼……感觉被你摸得好舒服，要融化了。"
+                    }
+                ]
+}

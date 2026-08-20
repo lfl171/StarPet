@@ -1,0 +1,98 @@
+{
+    "event":  "idle",
+    "phrases":  [
+                    {
+                        "weight":  2,
+                        "tags":  {
+                                     "gentle":  2
+                                 },
+                        "minLevel":  1,
+                        "text":  "今天也要好好吃饭哦。"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "active":  1,
+                                     "gentle":  1
+                                 },
+                        "minLevel":  1,
+                        "text":  "发呆中……呼哇～"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "proud":  3
+                                 },
+                        "minLevel":  1,
+                        "text":  "哼，我可没有在等你。"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "cool":  3
+                                 },
+                        "minLevel":  1,
+                        "text":  "……（安静地待着）"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "gentle":  2,
+                                     "active":  1
+                                 },
+                        "minLevel":  6,
+                        "text":  "要不要一起数星星？"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "active":  3
+                                 },
+                        "minLevel":  8,
+                        "text":  "陪我玩一会儿嘛～"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "gentle":  1,
+                                     "cool":  1
+                                 },
+                        "minLevel":  15,
+                        "text":  "主人的手机电量还够吗？"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "active":  2
+                                 },
+                        "minLevel":  1,
+                        "text":  "好无聊呀——主人陪我玩嘛～"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "gentle":  2
+                                 },
+                        "minLevel":  1,
+                        "text":  "我刚刚数了星星，一共 999 颗，够亮吗？"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "cool":  2,
+                                     "proud":  1
+                                 },
+                        "minLevel":  10,
+                        "text":  "……正在思考星空的奥秘，别打扰我。"
+                    },
+                    {
+                        "weight":  1,
+                        "tags":  {
+                                     "active":  1,
+                                     "gentle":  1
+                                 },
+                        "minLevel":  3,
+                        "text":  "咕噜咕噜～肚子在唱小夜曲了。"
+                    }
+                ]
+}
